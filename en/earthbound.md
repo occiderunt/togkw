@@ -2,7 +2,7 @@
 title: EarthBound
 description: A great game with fanatic fans.
 published: true
-date: '2026-12-03T16:53:33.676Z'
+date: '2026-12-03T16:55:04.196Z'
 tags: []
 editor: markdown
 dateCreated: '2026-12-03T16:53:33.676Z'
